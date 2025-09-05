@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teclas de Atalho do Pacote Office - Professor Juliano</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #2c3e50);
+            color: #fff;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .professor-badge {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #3498db;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin: 30px 0 20px;
+            color: #2ecc71;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 .icon {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin: 25px 0 15px;
+            color: #f39c12;
+        }
+        
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        
+        .intro {
+            font-size: 1.2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+        }
+        
+        .key-section {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .special-keys {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .special-key {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .special-key i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #3498db;
+        }
+        
+        .key-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .key-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        
+        .key-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .key-combination {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .key {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            min-width: 60px;
+            text-align: center;
+        }
+        
+        .plus {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .key-function {
+            font-size: 1.1rem;
+            text-align: center;
+        }
+        
+        .keyboard-img {
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .keyboard-img img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .tab {
+            padding: 15px 25px;
+            margin: 0 10px 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .tab:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .tab.active {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            transform: scale(1.05);
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .quiz-container {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+        
+        .question {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .option {
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .option:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .selected {
+            background: rgba(46, 204, 113, 0.3);
+            border: 2px solid #2ecc71;
+        }
+        
+        .correct {
+            background: rgba(46, 204, 113, 0.3);
+            border: 2px solid #2ecc71;
+        }
+        
+        .incorrect {
+            background: rgba(231, 76, 60, 0.3);
+            border: 2px solid #e74c3c;
+        }
+        
+        .submit-btn {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 15px;
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        
+        .submit-btn:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #2980b9, #3498db);
+        }
+        
+        .result {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            display: none;
+        }
+        
+        .success {
+            background: rgba(46, 204, 113, 0.2);
+            border: 2px solid #2ecc71;
+            display: block;
+        }
+        
+        .failure {
+            background: rgba(231, 76, 60, 0.2);
+            border: 2px solid #e74c3c;
+            display: block;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+        
+        .windows-badge {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+        
+        .word-badge {
+            background: linear-gradient(135deg, #2ecc71, #27ae60);
+        }
+        
+        .excel-badge {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+        
+        .powerpoint-badge {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        @media (max-width: 768px) {
+            .key-container, .options, .special-keys {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .professor-badge {
+                position: relative;
+                top: 0;
+                right: 0;
+                margin: 15px auto;
+                width: 200px;
+            }
+            
+            .nav-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .tab {
+                width: 80%;
+                margin-bottom: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Teclas de Atalho: Windows e Pacote Office</h1>
+            <div class="professor-badge">Professor Juliano</div>
+            <p>Aprenda a utilizar as teclas de atalho para aumentar sua produtividade</p>
+        </header>
+        
+        <div class="intro">
+            <p>As teclas de atalho são combinações de teclas que permitem executar ações rapidamente, sem precisar usar o mouse. Dominar esses atalhos pode economizar tempo e tornar o uso do computador muito mais eficiente.</p>
+        </div>
+        
+        <div class="keyboard-img">
+            <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Teclado de computador">
+        </div>
+        
+        <h2>Teclas Especiais do Windows</h2>
+        
+        <div class="special-keys">
+            <div class="special-key">
+                <i class="fab fa-windows"></i>
+                <h3>Tecla Windows (Win)</h3>
+                <p>A tecla Windows, identificada com o logotipo do Windows, é a principal tecla para acessar atalhos no sistema operacional. Ela está localizada na parte inferior esquerda do teclado, entre Ctrl e Alt.</p>
+            </div>
+            
+            <div class="special-key">
+                <i class="fas fa-exchange-alt"></i>
+                <h3>Tecla Alt</h3>
+                <p>A tecla Alt (Alternate) é usada em combinação com outras teclas para acessar funções alternativas ou menus. É fundamental para muitos atalhos de programas.</p>
+            </div>
+            
+            <div class="special-key">
+                <i class="fas fa-cog"></i>
+                <h3>Tecla Ctrl</h3>
+                <p>A tecla Ctrl (Control) é uma das teclas modificadoras mais importantes, usada em combinações para executar comandos de edição e formatação.</p>
+            </div>
+            
+            <div class="special-key">
+                <i class="fas fa-arrow-up"></i>
+                <h3>Tecla Shift</h3>
+                <p>A tecla Shift é usada para digitar caracteres superiores e em combinação com outras teclas para acessar funções alternativas.</p>
+            </div>
+        </div>
+        
+        <div class="nav-tabs">
+            <div class="tab active" onclick="showTab('windows')"><i class="fab fa-windows"></i> Windows</div>
+            <div class="tab" onclick="showTab('word')"><i class="fab fa-microsoft"></i> Word</div>
+            <div class="tab" onclick="showTab('excel')"><i class="fas fa-table"></i> Excel</div>
+            <div class="tab" onclick="showTab('powerpoint')"><i class="fas fa-presentation"></i> PowerPoint</div>
+            <div class="tab" onclick="showTab('quiz')"><i class="fas fa-question-circle"></i> Questionário</div>
+        </div>
+        
+        <!-- Windows Tab -->
+        <div id="windows" class="tab-content active">
+            <h2><i class="fab fa-windows"></i> Teclas de Atalho do Windows</h2>
+            
+            <div class="key-section">
+                <div class="key-container">
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">D</div>
+                        </div>
+                        <p class="key-function">Mostrar/Ocultar a Área de Trabalho</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">E</div>
+                        </div>
+                        <p class="key-function">Abrir o Explorador de Arquivos</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">L</div>
+                        </div>
+                        <p class="key-function">Bloquear o computador</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">I</div>
+                        </div>
+                        <p class="key-function">Abrir Configurações do Windows</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Alt</div>
+                            <div class="plus">+</div>
+                            <div class="key">Tab</div>
+                        </div>
+                        <p class="key-function">Alternar entre janelas abertas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">Esc</div>
+                        </div>
+                        <p class="key-function">Abrir Gerenciador de Tarefas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">R</div>
+                        </div>
+                        <p class="key-function">Abrir a caixa de diálogo Executar</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">S</div>
+                        </div>
+                        <p class="key-function">Abrir a Pesquisa do Windows</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">P</div>
+                        </div>
+                        <p class="key-function">Alternar modos de exibição</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">+</div>
+                        </div>
+                        <p class="key-function">Ampliar tela com a Lupa</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">D</div>
+                        </div>
+                        <p class="key-function">Criar nova área de trabalho virtual</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">→</div>
+                        </div>
+                        <p class="key-function">Mover para a área de trabalho à direita</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">F4</div>
+                        </div>
+                        <p class="key-function">Fechar área de trabalho virtual atual</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">S</div>
+                        </div>
+                        <p class="key-function">Capturar área da tela</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">V</div>
+                        </div>
+                        <p class="key-function">Abrir histórico da área de transferência</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">.</div>
+                        </div>
+                        <p class="key-function">Abrir painel de emojis</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">X</div>
+                        </div>
+                        <p class="key-function">Abrir menu de link rápido</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">F</div>
+                        </div>
+                        <p class="key-function">Pesquisar computadores (em rede)</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">U</div>
+                        </div>
+                        <p class="key-function">Abrir o Centro de Facilidade de Acesso</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Win</div>
+                            <div class="plus">+</div>
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">O</div>
+                        </div>
+                        <p class="key-function">Abrir teclado virtual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Word Tab -->
+        <div id="word" class="tab-content">
+            <h2><i class="fab fa-microsoft"></i> Teclas de Atalho do Microsoft Word</h2>
+            
+            <div class="key-section">
+                <div class="key-container">
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">N</div>
+                        </div>
+                        <p class="key-function">Criar novo documento</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">O</div>
+                        </div>
+                        <p class="key-function">Abrir documento existente</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">S</div>
+                        </div>
+                        <p class="key-function">Salvar documento</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">P</div>
+                        </div>
+                        <p class="key-function">Imprimir documento</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">B</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação Negrito</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">I</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação Itálico</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">U</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação Sublinhado</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Z</div>
+                        </div>
+                        <p class="key-function">Desfazer última ação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Y</div>
+                        </div>
+                        <p class="key-function">Refazer última ação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">C</div>
+                        </div>
+                        <p class="key-function">Copiar texto selecionado</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">X</div>
+                        </div>
+                        <p class="key-function">Recortar texto selecionado</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">V</div>
+                        </div>
+                        <p class="key-function">Colar texto</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">A</div>
+                        </div>
+                        <p class="key-function">Selecionar todo o documento</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">F</div>
+                        </div>
+                        <p class="key-function">Abrir caixa de localização</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">H</div>
+                        </div>
+                        <p class="key-function">Substituir texto</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">F7</div>
+                        </div>
+                        <p class="key-function">Verificar ortografia e gramática</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">K</div>
+                        </div>
+                        <p class="key-function">Inserir hiperlink</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Enter</div>
+                        </div>
+                        <p class="key-function">Inserir quebra de página</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">F3</div>
+                        </div>
+                        <p class="key-function">Alternar entre maiúsculas e minúsculas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">C</div>
+                        </div>
+                        <p class="key-function">Copiar formatação</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Excel Tab -->
+        <div id="excel" class="tab-content">
+            <h2><i class="fas fa-table"></i> Teclas de Atalho do Microsoft Excel</h2>
+            
+            <div class="key-section">
+                <div class="key-container">
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">F2</div>
+                        </div>
+                        <p class="key-function">Editar célula selecionada</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">;</div>
+                        </div>
+                        <p class="key-function">Inserir data atual</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">$</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação de moeda</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">#</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação de data</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">F4</div>
+                        </div>
+                        <p class="key-function">Repetir última ação ou alternar referências</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Page Up/Down</div>
+                        </div>
+                        <p class="key-function">Navegar entre planilhas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">L</div>
+                        </div>
+                        <p class="key-function">Ativar/desativar filtros</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Alt</div>
+                            <div class="plus">+</div>
+                            <div class="key">=</div>
+                        </div>
+                        <p class="key-function">Inserir função de soma automática</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">T</div>
+                        </div>
+                        <p class="key-function">Criar tabela</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Arrow Keys</div>
+                        </div>
+                        <p class="key-function">Navegar para extremidade dos dados</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">Arrow Keys</div>
+                        </div>
+                        <p class="key-function">Selecionar intervalo de dados</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">1</div>
+                        </div>
+                        <p class="key-function">Abrir formatação de células</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">~</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação geral</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">!</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação de número</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">%</div>
+                        </div>
+                        <p class="key-function">Aplicar formatação de porcentagem</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">-</div>
+                        </div>
+                        <p class="key-function">Excluir células, linhas ou colunas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">+</div>
+                        </div>
+                        <p class="key-function">Inserir células, linhas ou colunas</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Space</div>
+                        </div>
+                        <p class="key-function">Selecionar coluna inteira</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">Space</div>
+                        </div>
+                        <p class="key-function">Selecionar linha inteira</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Home</div>
+                        </div>
+                        <p class="key-function">Ir para o início da planilha</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PowerPoint Tab -->
+        <div id="powerpoint" class="tab-content">
+            <h2><i class="fas fa-presentation"></i> Teclas de Atalho do Microsoft PowerPoint</h2>
+            
+            <div class="key-section">
+                <div class="key-container">
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">F5</div>
+                        </div>
+                        <p class="key-function">Iniciar apresentação de slides</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">F5</div>
+                        </div>
+                        <p class="key-function">Iniciar apresentação a partir do slide atual</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">M</div>
+                        </div>
+                        <p class="key-function">Adicionar novo slide</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">D</div>
+                        </div>
+                        <p class="key-function">Duplicar slide ou objeto selecionado</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">B</div>
+                        </div>
+                        <p class="key-function">Tela preta durante apresentação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">W</div>
+                        </div>
+                        <p class="key-function">Tela branca durante apresentação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">C</div>
+                        </div>
+                        <p class="key-function">Copiar formatação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">V</div>
+                        </div>
+                        <p class="key-function">Colar formatação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">G</div>
+                        </div>
+                        <p class="key-function">Agroupar objetos selecionados</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">G</div>
+                        </div>
+                        <p class="key-function">Desagrupar objetos selecionados</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">S</div>
+                        </div>
+                        <p class="key-function">Salvar apresentação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Z</div>
+                        </div>
+                        <p class="key-function">Desfazer última ação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Y</div>
+                        </div>
+                        <p class="key-function">Refazer última ação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">N</div>
+                        </div>
+                        <p class="key-function">Próximo slide durante apresentação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">P</div>
+                        </div>
+                        <p class="key-function">Slide anterior durante apresentação</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Enter</div>
+                        </div>
+                        <p class="key-function">Inserir quebra de linha no mesmo quadro</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">K</div>
+                        </div>
+                        <p class="key-function">Inserir hiperlink</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Alt</div>
+                            <div class="plus">+</div>
+                            <div class="key">F9</div>
+                        </div>
+                        <p class="key-function">Mostrar/ocultar guias de grade</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">+</div>
+                        </div>
+                        <p class="key-function">Aumentar tamanho da fonte</p>
+                    </div>
+                    
+                    <div class="key-card">
+                        <div class="key-combination">
+                            <div class="key">Ctrl</div>
+                            <div class="plus">+</div>
+                            <div class="key">Shift</div>
+                            <div class="plus">+</div>
+                            <div class="key">&lt;</div>
+                        </div>
+                        <p class="key-function">Diminuir tamanho da fonte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Quiz Tab -->
+        <div id="quiz" class="tab-content">
+            <h2><i class="fas fa-question-circle"></i> Questionário: Teste seu Conhecimento</h2>
+            
+            <div class="quiz-container">
+                <!-- Windows Questions -->
+                <div class="question">
+                    <p><span class="category-badge windows-badge">Windows</span> 1. Qual atalho é usado para copiar um item selecionado?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 1, 'a')">A) Ctrl + X</div>
+                        <div class="option" onclick="selectOption(this, 1, 'b')">B) Ctrl + C</div>
+                        <div class="option" onclick="selectOption(this, 1, 'c')">C) Ctrl + V</div>
+                        <div class="option" onclick="selectOption(this, 1, 'd')">D) Ctrl + Z</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge windows-badge">Windows</span> 2. Qual tecla de atalho mostra a área de trabalho?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 2, 'a')">A) Win + E</div>
+                        <div class="option" onclick="selectOption(this, 2, 'b')">B) Win + D</div>
+                        <div class="option" onclick="selectOption(this, 2, 'c')">C) Win + L</div>
+                        <div class="option" onclick="selectOption(this, 2, 'd')">D) Win + R</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge windows-badge">Windows</span> 3. Como você abre o Gerenciador de Tarefas diretamente?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 3, 'a')">A) Ctrl + Alt + Del</div>
+                        <div class="option" onclick="selectOption(this, 3, 'b')">B) Ctrl + Shift + Esc</div>
+                        <div class="option" onclick="selectOption(this, 3, 'c')">C) Alt + F4</div>
+                        <div class="option" onclick="selectOption(this, 3, 'd')">D) Win + Tab</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge windows-badge">Windows</span> 4. Qual atalho é usado para alternar entre janelas abertas?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 4, 'a')">A) Alt + Tab</div>
+                        <div class="option" onclick="selectOption(this, 4, 'b')">B) Win + Tab</div>
+                        <div class="option" onclick="selectOption(this, 4, 'c')">C) Ctrl + Tab</div>
+                        <div class="option" onclick="selectOption(this, 4, 'd')">D) Shift + Tab</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge windows-badge">Windows</span> 5. Qual é a função do atalho Win + L?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 5, 'a')">A) Bloquear o computador</div>
+                        <div class="option" onclick="selectOption(this, 5, 'b')">B) Logoff do usuário</div>
+                        <div class="option" onclick="selectOption(this, 5, 'c')">C) Desligar o computador</div>
+                        <div class="option" onclick="selectOption(this, 5, 'd')">D) Reiniciar o computador</div>
+                    </div>
+                </div>
+                
+                <!-- Word Questions -->
+                <div class="question">
+                    <p><span class="category-badge word-badge">Word</span> 6. Qual atalho aplica formatação negrito no texto selecionado?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 6, 'a')">A) Ctrl + I</div>
+                        <div class="option" onclick="selectOption(this, 6, 'b')">B) Ctrl + U</div>
+                        <div class="option" onclick="selectOption(this, 6, 'c')">C) Ctrl + B</div>
+                        <div class="option" onclick="selectOption(this, 6, 'd')">D) Ctrl + N</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge word-badge">Word</span> 7. Qual atalho salva o documento atual?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 7, 'a')">A) Ctrl + O</div>
+                        <div class="option" onclick="selectOption(this, 7, 'b')">B) Ctrl + P</div>
+                        <div class="option" onclick="selectOption(this, 7, 'c')">C) Ctrl + S</div>
+                        <div class="option" onclick="selectOption(this, 7, 'd')">D) Ctrl + A</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge word-badge">Word</span> 8. Qual atalho imprime o documento atual?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 8, 'a')">A) Ctrl + P</div>
+                        <div class="option" onclick="selectOption(this, 8, 'b')">B) Ctrl + I</div>
+                        <div class="option" onclick="selectOption(this, 8, 'c')">C) Ctrl + O</div>
+                        <div class="option" onclick="selectOption(this, 8, 'd')">D) Ctrl + T</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge word-badge">Word</span> 9. Qual atalho aplica formatação itálico no texto selecionado?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 9, 'a')">A) Ctrl + B</div>
+                        <div class="option" onclick="selectOption(this, 9, 'b')">B) Ctrl + I</div>
+                        <div class="option" onclick="selectOption(this, 9, 'c')">C) Ctrl + U</div>
+                        <div class="option" onclick="selectOption(this, 9, 'd')">D) Ctrl + K</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge word-badge">Word</span> 10. Qual atalho cria um novo documento em branco?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 10, 'a')">A) Ctrl + O</div>
+                        <div class="option" onclick="selectOption(this, 10, 'b')">B) Ctrl + N</div>
+                        <div class="option" onclick="selectOption(this, 10, 'c')">C) Ctrl + W</div>
+                        <div class="option" onclick="selectOption(this, 10, 'd')">D) Ctrl + D</div>
+                    </div>
+                </div>
+                
+                <!-- Excel Questions -->
+                <div class="question">
+                    <p><span class="category-badge excel-badge">Excel</span> 11. Qual tecla pressionada para editar uma célula?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 11, 'a')">A) F1</div>
+                        <div class="option" onclick="selectOption(this, 11, 'b')">B) F2</div>
+                        <div class="option" onclick="selectOption(this, 11, 'c')">C) F4</div>
+                        <div class="option" onclick="selectOption(this, 11, 'd')">D) F5</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge excel-badge">Excel</span> 12. Qual atalho insere a data atual em uma célula?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 12, 'a')">A) Ctrl + .</div>
+                        <div class="option" onclick="selectOption(this, 12, 'b')">B) Ctrl + ;</div>
+                        <div class="option" onclick="selectOption(this, 12, 'c')">C) Ctrl + ,</div>
+                        <div class="option" onclick="selectOption(this, 12, 'd')">D) Ctrl + '</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge excel-badge">Excel</span> 13. Qual atalho alterna entre referências absolutas e relativas?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 13, 'a')">A) F2</div>
+                        <div class="option" onclick="selectOption(this, 13, 'b')">B) F3</div>
+                        <div class="option" onclick="selectOption(this, 13, 'c')">C) F4</div>
+                        <div class="option" onclick="selectOption(this, 13, 'd')">D) F5</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge excel-badge">Excel</span> 14. Qual atalho aplica formatação de moeda?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 14, 'a')">A) Ctrl + Shift + $</div>
+                        <div class="option" onclick="selectOption(this, 14, 'b')">B) Ctrl + Shift + #</div>
+                        <div class="option" onclick="selectOption(this, 14, 'c')">C) Ctrl + Shift + %</div>
+                        <div class="option" onclick="selectOption(this, 14, 'd')">D) Ctrl + Shift + &</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge excel-badge">Excel</span> 15. Como navegar entre planilhas no Excel?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 15, 'a')">A) Ctrl + Page Up/Down</div>
+                        <div class="option" onclick="selectOption(this, 15, 'b')">B) Alt + Page Up/Down</div>
+                        <div class="option" onclick="selectOption(this, 15, 'c')">C) Shift + Page Up/Down</div>
+                        <div class="option" onclick="selectOption(this, 15, 'd')">D) Ctrl + Tab</div>
+                    </div>
+                </div>
+                
+                <!-- PowerPoint Questions -->
+                <div class="question">
+                    <p><span class="category-badge powerpoint-badge">PowerPoint</span> 16. Qual tecla inicia a apresentação de slides?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 16, 'a')">A) F3</div>
+                        <div class="option" onclick="selectOption(this, 16, 'b')">B) F4</div>
+                        <div class="option" onclick="selectOption(this, 16, 'c')">C) F5</div>
+                        <div class="option" onclick="selectOption(this, 16, 'd')">D) F6</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge powerpoint-badge">PowerPoint</span> 17. Qual atalho adiciona a new slide?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 17, 'a')">A) Ctrl + M</div>
+                        <div class="option" onclick="selectOption(this, 17, 'b')">B) Ctrl + N</div>
+                        <div class="option" onclick="selectOption(this, 17, 'c')">C) Ctrl + S</div>
+                        <div class="option" onclick="selectOption(this, 17, 'd')">D) Ctrl + P</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge powerpoint-badge">PowerPoint</span> 18. Qual tecla mostra tela preta durante a apresentação?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 18, 'a')">A) B</div>
+                        <div class="option" onclick="selectOption(this, 18, 'b')">B) P</div>
+                        <div class="option" onclick="selectOption(this, 18, 'c')">C) W</div>
+                        <div class="option" onclick="selectOption(this, 18, 'd')">D) T</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge powerpoint-badge">PowerPoint</span> 19. Qual atalho duplica um slide ou objeto selecionado?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 19, 'a')">A) Ctrl + C</div>
+                        <div class="option" onclick="selectOption(this, 19, 'b')">B) Ctrl + X</div>
+                        <div class="option" onclick="selectOption(this, 19, 'c')">C) Ctrl + V</div>
+                        <div class="option" onclick="selectOption(this, 19, 'd')">D) Ctrl + D</div>
+                    </div>
+                </div>
+                
+                <div class="question">
+                    <p><span class="category-badge powerpoint-badge">PowerPoint</span> 20. Qual atalho inicia a apresentação a partir do slide atual?</p>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 20, 'a')">A) Shift + F5</div>
+                        <div class="option" onclick="selectOption(this, 20, 'b')">B) Ctrl + F5</div>
+                        <div class="option" onclick="selectOption(this, 20, 'c')">C) Alt + F5</div>
+                        <div class="option" onclick="selectOption(this, 20, 'd')">D) F5</div>
+                    </div>
+                </div>
+                
+                <button class="submit-btn" onclick="checkAnswers()">Verificar Respostas</button>
+                
+                <div id="result" class="result"></div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Pratique regularmente para memorizar os atalhos e aumentar sua produtividade!</p>
+        </footer>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            // Hide all tab contents
+            const tabContents = document.querySelectorAll('.tab-content');
+            tabContents.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show the selected tab content
+            document.getElementById(tabName).classList.add('active');
+            
+            // Update active tab
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Find and activate the clicked tab
+            event.currentTarget.classList.add('active');
+        }
+        
+        const answers = {};
+        for (let i = 1; i <= 20; i++) {
+            answers[i] = null;
+        }
+        
+        const correctAnswers = {
+            1: 'b',
+            2: 'b',
+            3: 'b',
+            4: 'a',
+            5: 'a',
+            6: 'c',
+            7: 'c',
+            8: 'a',
+            9: 'b',
+            10: 'b',
+            11: 'b',
+            12: 'b',
+            13: 'c',
+            14: 'a',
+            15: 'a',
+            16: 'c',
+            17: 'a',
+            18: 'a',
+            19: 'd',
+            20: 'a'
+        };
+        
+        function selectOption(element, question, option) {
+            // Remove previous selection for this question
+            const options = element.parentElement.querySelectorAll('.option');
+            options.forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            
+            // Mark selected option
+            element.classList.add('selected');
+            
+            // Store the answer
+            answers[question] = option;
+        }
+        
+        function checkAnswers() {
+            let score = 0;
+            
+            // Check each answer
+            for (let i = 1; i <= 20; i++) {
+                if (answers[i] === correctAnswers[i]) {
+                    score++;
+                    // Mark correct answer
+                    const options = document.querySelectorAll(`.question:nth-child(${i}) .option`);
+                    options.forEach(opt => {
+                        if (opt.getAttribute('onclick').includes(`'${correctAnswers[i]}'`)) {
+                            opt.classList.add('correct');
+                        }
+                    });
+                } else if (answers[i] !== null) {
+                    // Mark incorrect answer
+                    const options = document.querySelectorAll(`.question:nth-child(${i}) .option`);
+                    options.forEach(opt => {
+                        if (opt.getAttribute('onclick').includes(`'${answers[i]}'`)) {
+                            opt.classList.add('incorrect');
+                        }
+                        if (opt.getAttribute('onclick').includes(`'${correctAnswers[i]}'`)) {
+                            opt.classList.add('correct');
+                        }
+                    });
+                }
+            }
+            
+            // Display result
+            const resultElement = document.getElementById('result');
+            resultElement.textContent = `Você acertou ${score} de 20 perguntas.`;
+            
+            if (score >= 16) {
+                resultElement.classList.add('success');
+                resultElement.classList.remove('failure');
+                resultElement.innerHTML += '<p>Excelente! Você domina as teclas de atalho!</p>';
+            } else if (score >= 10) {
+                resultElement.classList.add('success');
+                resultElement.classList.remove('failure');
+                resultElement.innerHTML += '<p>Bom trabalho! Continue praticando para melhorar!</p>';
+            } else {
+                resultElement.classList.add('failure');
+                resultElement.classList.remove('success');
+                resultElement.innerHTML += '<p>Estude um pouco mais e tente novamente!</p>';
+            }
+            
+            // Scroll to result
+            resultElement.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
